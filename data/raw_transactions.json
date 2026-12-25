@@ -1,0 +1,29 @@
+[
+    {
+        "transaction_id": "J001",
+        "account_id": "A201",
+        "amount": 5000,
+        "timestamp": "2026-12-25 11:00:00",
+        "transaction_type": "UPI",
+        "status": "Success",
+        "location": "Pune"
+    },
+    {
+        "transaction_id": "J002",
+        "account_id": "A202",
+        "amount": 15000,
+        "timestamp": "2026-12-25 11:05:00",
+        "transaction_type": "NEFT",
+        "status": "Success",
+        "location": "Mumbai"
+    },
+    {
+        "transaction_id": "J003",
+        "account_id": "",
+        "amount": 2000,
+        "timestamp": "2026-12-25 11:10:00",
+        "transaction_type": "UPI",
+        "status": "Success",
+        "location": "Pune"
+    }
+]

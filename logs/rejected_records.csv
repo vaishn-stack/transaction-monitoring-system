@@ -1,0 +1,11 @@
+transaction_id,account_id,amount,timestamp,transaction_type,status,location,rejection_reason,source_row
+T006,,2000,2026-12-25 10:25:00,UPI,Success,Pune,Missing Account ID,6
+T002,A102,10000,2026-12-25 10:05:00,NEFT,Success,Mumbai,Duplicate Transaction ID,7
+T008,A108,-500,2026-12-25 10:30:00,UPI,Success,Pune,Invalid Amount,8
+T009,A109,7000,invalid-date,UPI,Success,Pune,Invalid Timestamp,9
+J003,,2000,2026-12-25 11:10:00,UPI,Success,Pune,Missing Account ID,3
+T006,,2000,2026-12-25 10:25:00,UPI,Success,Pune,Missing Account ID,6
+T002,A102,10000,2026-12-25 10:05:00,NEFT,Success,Mumbai,Duplicate Transaction ID,7
+T008,A108,-500,2026-12-25 10:30:00,UPI,Success,Pune,Invalid Amount,8
+T009,A109,7000,invalid-date,UPI,Success,Pune,Invalid Timestamp,9
+J003,,2000,2026-12-25 11:10:00,UPI,Success,Pune,Missing Account ID,3
