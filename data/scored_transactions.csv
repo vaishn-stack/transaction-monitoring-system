@@ -1,0 +1,8 @@
+transaction_id,account_id,amount,timestamp,transaction_type,status,location,risk_score,risk_level,alert_count
+T001,A101,5000.0,2026-12-25 10:00:00,UPI,success,Pune,0,Low Risk,0
+T002,A102,10000.0,2026-12-25 10:05:00,NEFT,success,Mumbai,0,Low Risk,0
+T003,A103,25000.0,2026-12-25 10:10:00,IMPS,success,Nashik,0,Low Risk,0
+T004,A104,15000.0,2026-12-25 10:15:00,UPI,failed,Pune,20,Low Risk,0
+T005,A105,500000.0,2026-12-25 10:20:00,NEFT,success,Mumbai,20,Low Risk,1
+J001,A201,5000.0,2026-12-25 11:00:00,UPI,success,Pune,0,Low Risk,0
+J002,A202,15000.0,2026-12-25 11:05:00,NEFT,success,Mumbai,0,Low Risk,0

@@ -1,0 +1,2 @@
+transaction_id,account_id,amount,timestamp,location,rule_name,risk_level,description
+T005,A105,500000.0,2026-12-25 10:20:00,Mumbai,HIGH_VALUE_TRANSACTION,HIGH,Transaction amount exceeds 100000
